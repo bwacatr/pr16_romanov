@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/silver"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:elevation="4dp"
+        android:id="@+id/myToolBar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="@color/slateGray"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/SP"
+            android:textColor="@color/white"
+            android:textSize="30sp"/>
+    </androidx.appcompat.widget.Toolbar>
+
+    <EditText
+        android:id="@+id/Login"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/login"
+        android:textAlignment="viewStart"
+        android:paddingLeft="20dp"
+        android:layout_marginLeft="55dp"
+
+
+        android:textColorHint="@color/Gray"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/Password"
+        android:paddingLeft="20dp"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/password"
+        android:textSize="30sp"
+
+        android:layout_marginLeft="55dp"
+         />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="300dp"
+        android:layout_height="80dp"
+        android:text="@string/Save"
+        android:layout_marginLeft="55dp"
+        android:background="@drawable/button"
+        android:layout_marginTop="20dp"
+        android:textSize="25sp"
+        android:textColor="@color/mintCream"
+        android:id="@+id/Save"
+        android:onClick="handler"
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/Load"
+        android:layout_width="300dp"
+        android:layout_height="80dp"
+        android:layout_marginLeft="55dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/button"
+        android:text="@string/Load"
+        android:textColor="@color/mintCream"
+        android:textSize="25sp" />
+
+
+</LinearLayout>

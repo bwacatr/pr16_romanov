@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:orientation="vertical"
+    android:background="@color/silver">
+
+    <androidx.appcompat.widget.Toolbar
+        android:elevation="4dp"
+        android:id="@+id/myToolBar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="@color/slateGray"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/SP"
+            android:textColor="@color/white"
+            android:textSize="30sp"/>
+    </androidx.appcompat.widget.Toolbar>
+
+    <TextView
+        android:id="@+id/textviewName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/name"
+        android:textSize="30sp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="300dp"
+        android:layout_height="80dp"
+        android:text="@string/back"
+        android:layout_marginLeft="55dp"
+        android:background="@drawable/button"
+        android:layout_marginTop="20dp"
+        android:textSize="25sp"
+        android:textColor="@color/mintCream"
+        android:id="@+id/Back"
+        android:onClick="goBack"
+        />
+
+
+
+</LinearLayout>

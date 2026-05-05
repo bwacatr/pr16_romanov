@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">pr16</string>
+    <string name="login">login</string>
+    <string name="password">password</string>
+    <string name="Save">save</string>
+    <string name="Load">load</string>
+    <string name="SP">Shared Preferences</string>
+    <string name="name">Ваше имя:</string>
+    <string name = "back">Назад</string>
+</resources>
